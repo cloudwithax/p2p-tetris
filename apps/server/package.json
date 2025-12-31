@@ -1,0 +1,24 @@
+{
+  "name": "@p2p-tetris/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "echo 'No build needed for server'",
+    "lint": "biome check .",
+    "format": "biome format --write ."
+  },
+  "dependencies": {
+    "hono": "latest",
+    "gun": "latest",
+    "@hono/node-server": "latest",
+    "@p2p-tetris/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "latest",
+    "typescript": "latest",
+    "@types/node": "latest"
+  }
+}
